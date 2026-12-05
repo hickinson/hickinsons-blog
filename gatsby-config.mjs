@@ -68,15 +68,6 @@ const config = {
       }
     },
     {
-      resolve: `gatsby-plugin-google-gtag`,
-      options: {
-        trackingIds: ["G-94373ZKHEE"],
-        gtagConfig: {
-          anonymize_ip: true,
-        },
-      }
-    },
-    {
       resolve: 'gatsby-source-filesystem',
       options: {
         name: "mdx",
