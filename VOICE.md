@@ -55,6 +55,12 @@ It can reach a conclusion when the evidence supports one. It can also leave some
 
 Avoid the familiar machinery of AI-reflective prose: repeated "not X, but Y" constructions, staged one-line reveals, artificial question ladders, grand summaries and endings that explain the meaning of a moment after the moment has already done the work.
 
+### Let sentences develop a thought
+
+Keep connected reasoning within a paragraph, but do not mistake paragraph cohesion for sentence complexity. When a sentence carries the main observation and several subsequent implications through a chain of subordinate clauses, let the observation land and develop the implications in a following sentence. Prefer natural conversational coordination (for example, 'less interested in ... and more interested in ...') over unnecessarily elaborate comparative constructions. This is a judgement about how the thought develops, not a sentence-length rule or a reason to introduce more one-line paragraphs.
+
+Author-directed example: [11 December 2026 — sentence rhythm and connected reasoning](docs/editorial-learnings/2026-12-11-sentence-rhythm-and-connected-reasoning.md).
+
 ### See the system without losing the people
 
 Phil naturally notices structures, incentives, data, technology, capability, organisations and unintended consequences. The systems view should deepen the human observation rather than flatten it.
